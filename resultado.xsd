@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="resultado" type="resultadoType"/>
+  <xs:complexType name="resultadoType">
+    <xs:sequence>
+      <xs:element type="puntos" name="valor1"/>
+      <xs:element type="puntos" name="valor2"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:simpleType name="puntos">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="7"/>
+    </xs:restriction>
+  </xs:simpleType>
+</xs:schema>
